@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #faf7f2;
+  --color-ivory-warm: #f3ede2;
+  --color-emerald-deep: #0e2a26;
+  --color-emerald-dark: #091c19;
+  --color-emerald-muted: #1b433e;
+  --color-gold: #c5a059;
+  --color-gold-light: #e2cb98;
+  --color-gold-dark: #9c7938;
+  --color-ink: #1f2421;
+  --color-ink-muted: #5a6560;
+
+  --font-script: var(--font-script), cursive;
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #091c19;
+    color: #1f2421;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
+
+/* Subtle luxury paper grain & gold shimmer utilities */
+.paper-surface {
+  background-color: #faf7f2;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(197, 160, 89, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 82% 78%, rgba(14, 42, 38, 0.06) 0%, transparent 48%),
+    linear-gradient(180deg, #fcfaf6 0%, #f5efe4 50%, #faf7f2 100%);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #9c7938 0%, #d4b26f 48%, #9c7938 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-border-card {
+  border: 1px solid rgba(197, 160, 89, 0.35);
+  box-shadow:
+    0 20px 50px -24px rgba(14, 42, 38, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+/* Smooth spin for music disc */
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-slow-spin {
+  animation: slowSpin 7s linear infinite;
+}
+
+/* Reveal animation classes */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Subtle pulse for countdown digits */
+@keyframes gentleFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 3.4s ease-in-out infinite;
+}
