@@ -8,7 +8,7 @@ export const WEDDING_DATA = {
   eventISOStart: "2027-01-03T13:00:00+07:00",
   eventName: "Ijab Qabul & Family Feast",
   venueName: "Wisma BAKA Pondok Klaten",
-  venueSubtitle: "Pondok, Karanganom, Klaten, Jawa Tengah",
+  venueSubtitle: "Pondok, Klaten, Jawa Tengah",
   coordinates: {
     lat: -7.708550731958881,
     lng: 110.59945337008686,
