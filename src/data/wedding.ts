@@ -32,17 +32,20 @@ export const WEDDING_DATA = {
     shortName: "Retno",
     fullName: "Retno Ambarwati",
     parents: "Putri Bapak Suyanto (Almarhum) & Ibu Apriyanti (Almarhum)",
+    address: "Kampung Pondok, RT 02/RW 07, Klaten",
   },
   groom: {
     shortName: "Triyono",
     fullName: "Triyono",
     parents: "Putra Bapak Poniman (Almarhum) & Ibu Partiyem",
+    address: "Desa Merbung Kulon, RT 01/RW 01, Merbung, Klaten",
   },
   copy: {
     greeting: "Assalamualaikum Wr. Wb.",
     intro:
       "Dengan memohon rahmat dan ridho Allah SWT, serta dengan segala kerendahan hati, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan kami:",
     hope: "Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.",
+    homeNotice: "MOHON MAAF TIDAK MENERIMA TAMU UNDANGAN DI RUMAH.",
     closingLead: "Atas kehadiran dan doa restunya, kami ucapkan",
     closingThanks: "Terima Kasih",
     closingRegard: "Hormat Kami yang Berbahagia,",

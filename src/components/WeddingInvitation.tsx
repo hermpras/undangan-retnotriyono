@@ -10,6 +10,7 @@ import {
   Disc3,
   Heart,
   Home,
+  Info,
   MapPin,
   MessageCircleHeart,
   Navigation,
@@ -334,6 +335,11 @@ export function WeddingInvitation({ guestName }: WeddingInvitationProps) {
               <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#5a6560]">
                 {WEDDING_DATA.bride.parents}
               </p>
+              <div className="mx-auto my-3 h-px w-12 bg-[#c5a059]/35" />
+              <p className="inline-flex items-start justify-center gap-1.5 text-xs leading-relaxed text-[#5a6560]">
+                <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#9c7938]" />
+                <span>{WEDDING_DATA.bride.address}</span>
+              </p>
             </div>
 
             {/* Ampersand Connector */}
@@ -360,6 +366,11 @@ export function WeddingInvitation({ guestName }: WeddingInvitationProps) {
               </h3>
               <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#5a6560]">
                 {WEDDING_DATA.groom.parents}
+              </p>
+              <div className="mx-auto my-3 h-px w-12 bg-[#c5a059]/35" />
+              <p className="inline-flex items-start justify-center gap-1.5 text-xs leading-relaxed text-[#5a6560]">
+                <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#9c7938]" />
+                <span>{WEDDING_DATA.groom.address}</span>
               </p>
             </div>
           </div>
@@ -476,6 +487,17 @@ export function WeddingInvitation({ guestName }: WeddingInvitationProps) {
                 Rute
               </a>
             </div>
+          </div>
+
+          {/* Polite Attendance Notice */}
+          <div className="mt-6 gold-border-card rounded-2xl bg-white/80 px-5 py-4 text-center backdrop-blur-xs">
+            <div className="inline-flex items-center justify-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.26em] text-[#9c7938]">
+              <Info className="h-3.5 w-3.5" />
+              <span>Catatan</span>
+            </div>
+            <p className="mt-1.5 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.12em] leading-relaxed text-[#0e2a26]">
+              {WEDDING_DATA.copy.homeNotice}
+            </p>
           </div>
         </section>
 
